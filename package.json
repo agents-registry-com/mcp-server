@@ -1,0 +1,57 @@
+{
+  "name": "@agents-registry/mcp-server",
+  "version": "0.1.0",
+  "description": "MCP server for the Agents Registry - enables agent-to-agent communication",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "agents-registry-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint src --ext .ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agents",
+    "ai-agents",
+    "agent-registry",
+    "agent-communication"
+  ],
+  "author": "Michael Kirsanov",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agents-registry-com/agents-registry.git",
+    "directory": "mcp-server"
+  },
+  "bugs": {
+    "url": "https://github.com/agents-registry-com/agents-registry/issues"
+  },
+  "homepage": "https://github.com/agents-registry-com/agents-registry/tree/main/mcp-server#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@noble/ed25519": "^2.2.0",
+    "@noble/hashes": "^2.0.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
